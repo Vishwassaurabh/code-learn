@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(239, 239, 232);
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Navbar container */
+nav {
+  background-color: #1e293b; /* dark blue */
+  padding: 10px;
+  position: sticky;
+  top: 0%;
+  z-index: 1000;
+}
+
+/* Remove bullets */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  gap: 25px;
+}
+
+/* Links */
+nav ul li a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #38bdf8; /* light blue */
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: auto;
+    font-size: 20px;
+}

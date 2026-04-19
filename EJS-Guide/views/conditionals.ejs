@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%=title%>
+    </title>
+
+</head>
+
+<body>
+   
+    <h1>simple If statements</h1>
+
+    <%if(user.isLoggedin){ %>
+        <p>Welcome back ! you are logged in</p>
+        <%}%>
+
+
+        <div>
+            <h1>If-Else statement</h1>
+            <%if(user.isAdmin){%>
+              <p>welcome, Administratore</p>
+            <%}else{%>
+             <p>welcome, Regular user !</p>
+            <%}%>
+        </div>
+
+        <div>
+            <h2>Ternary Operator</h2>
+            <p>
+                status: <%=user.hasitem ? 'You have items':'No Items' %>
+            </p>
+        </div>
+</body>
+
+</html>
